@@ -1,5 +1,5 @@
 public class access_modifier {
-    private int salary = 5000;
+    private final int salary = 5000;
     int age = 30;
     protected String dept = "it";
     public String name = "gojo";
